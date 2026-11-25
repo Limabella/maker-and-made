@@ -1,0 +1,33 @@
+{
+  "title": "Onion and Jung's Travels",
+  "release_status": "teaser",
+  "version": "v002",
+  "archived_at": "2026-11-25",
+  "images": [
+    {
+      "file": "01-rye-field-v002.png",
+      "title": "1. 호밀밭의 파수꾼 오마주 — 보호와 성장",
+      "asset_id": "ip-cade83f6ac3bfe3e5b8f",
+      "version": "v002",
+      "sha256": "34dd2aee85b60cbeb7758ab24697b8f392f379a7f26e4410ea9bb4f7a4bb52cf",
+      "canonical_source": "ip/productions/banners/onion-jung-journey/01-rye-field-v002.png"
+    },
+    {
+      "file": "02-misty-lake-v002.png",
+      "title": "2. 싯다르타 오마주 — 흐르는 물과 뱃사공",
+      "asset_id": "ip-48fb31d5c9b586740020",
+      "version": "v002",
+      "sha256": "86411fdec6a58f7784e41cb783aecea7e26250721eb080552f3fb480374f3e7d",
+      "canonical_source": "ip/productions/banners/onion-jung-journey/02-misty-lake-v002.png"
+    },
+    {
+      "file": "03-freud-study-v002.png",
+      "title": "3. 철학 문답 오마주 — 청년의 질문과 경청",
+      "asset_id": "ip-93300aaf3f670426d643",
+      "version": "v002",
+      "sha256": "fbacebbbfd71f0a61da77eafe56657e434aa849c8f2798a2e9114bbcc7db2407",
+      "canonical_source": "ip/productions/banners/onion-jung-journey/03-freud-study-v002.png"
+    }
+  ],
+  "note": "Teaser archive only. The existing Battlefield Negotiation banner remains the active root README banner."
+}
