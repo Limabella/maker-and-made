@@ -26,6 +26,12 @@ MaAM is not only a chatbot collection. It is a world model for:
 - support agents with explicit safety boundaries
 - game/Unity visualization prototypes
 
+### Skyride (10m-preview) | Test Video
+
+![Baek Gijun and Onion Bot riding a roller coaster at sunset](artifacts/skyride/Skyride_Glow_BKG-O_ONN-O.gif)
+
+Baek Gijun (BKG-O) waves on the way down. Onion Bot (ONN-O) keeps both hands near the bar and saves a small smile for the end.
+
 ---
 
 ## Current Direction
